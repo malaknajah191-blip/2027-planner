@@ -1,6 +1,6 @@
 """A little 2027 planner that opens in your browser.
 
-Start it with:  python cute_planner_web.py
+Start it with:  python planner.py
 Stop it with:   Ctrl+C
 """
 import json
